@@ -242,13 +242,13 @@ function App() {
 
   {project.category === "Data Analytics" ? (
     <img
-      src="/projects/schengen-dashboard.png"
+      src={`${import.meta.env.BASE_URL}projects/schengen-dashboard.png`}
       alt="Schengen Visa Statistics Power BI dashboard"
       className="project-screenshot"
     />
   ) : project.category === "Machine Learning" ? (
     <img
-      src="/projects/learnmate.png"
+      src={`${import.meta.env.BASE_URL}projects/learnmate.png`}
       alt="LearnMate learning assistant application"
       className="project-screenshot"
     />
